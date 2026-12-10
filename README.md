@@ -1,4 +1,4 @@
-# 🤖 AI Task Tracker & Reminder Agent (n8n)
+**AI AUTOMATION ( TASK TRACKER AND REMINDER AGENT)**
 
 An AI-powered Project Management Automation built using **n8n**, **OpenAI**, **Google Sheets**, and **Gmail**.
 
